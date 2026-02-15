@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 0;
+  
+}
+.HEADER{
+  display: flex;
+  background-color: #333;
+  justify-content: center;
+  transition: 0.3s ease;
+  
+}
+.HEADER a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+}
+.HEADER a:hover{
+  background-color: #ddd;
+  color: black;
+  transform: scale(1.3);
+  border-radius: 10px;
+}
+.navbar {
+  display: flex;
+  background-color: #333;
+  justify-content: center;
+  text-transform: uppercase;
+  transition: 0.3s ease;
+  
+}
+
+.navbar a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+ 
+}
+
+.navbar a:hover {
+  background-color: #ddd;
+  color: black;
+  transform: scale(1.2);
+  border-radius: 10px;
+ 
+  
+}
+
+.container {  
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.leftside { 
+  flex: 50%;
+  background-color: #1abc9c;
+  padding: 20px;
+}
+
+.rightside {
+  flex: 50%;
+  background-color: rgb(162, 167, 124);
+  padding: 20px;
+  
+}
+
+.img {
+  background-color: #aaa;
+  padding: 20px;
+  border-radius: 100%;
+  
+}
+img{
+  border-radius: 50%;
+  padding: 0;
+  
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+}
+.SKILLS{
+  background-color: #e2d6d6;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  
+}
+.SKILLS ul li{
+  list-style-type: square;
+}
+
+.LOGO{
+    padding: 20px;
+    background-color: #1abc9c;
+    text-align: center;
+}
+#logo{
+  border-radius: 50%;
+  
+}
+
+#EducationalBackground ul li{
+  list-style-type: square;
+}
+
+#NAME{
+    text-align: center;
+}
+
+.text{
+  width: 100%;
+  background-color:  #1abc9c;
+  padding: 20px;
+}
+span{
+  font-size: 50px;
+}
+span::after{
+  content: "";
+  color: #354441;
+  padding-left: 8px;
+  animation: text 7s infinite;
+}
+@keyframes text{
+  0%, 25%{
+    content: "I'm Renee P. Combis Jr.";
+  }
+  26%, 50%{
+    content: "I am a Web Developer";
+  }
+  51%, 75%{
+    content: "I am a Student ";
+  }
+  76%, 100%{
+    content: "I am a Front End Developer";
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .container, .navbar {   
+    flex-direction: column;
+  }
+}
+.scriptdesign{
+  background-color: pink;
+}
+
